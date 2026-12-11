@@ -1,10 +1,4 @@
 {
-  "mid-mp3s/Ma Meilleure Ennemie.mp3": [
-    "metadata:653f930d06731d66e006b36f"
-  ],
-  "mid-mp3s/What Have They Done to Us.mp3": [
-    "metadata:775f2ca6de661845dbd15809"
-  ],
   "mp3/[ID] Enemy.mp3": [
     "metadata:1d38799fabf27ccc6b629a54"
   ],
@@ -38,9 +32,6 @@
   ],
   "mid-mp3s/Je te laisserai des mots.mp3": [
     "metadata:6cde70a46de15c682580394a"
-  ],
-  "mid-mp3s/Paint the Town Blue.mp3": [
-    "metadata:6de3d800bab2269a39290de8"
   ],
   "mid-mp3s/juliet.mp3": [
     "metadata:72c205482e9e8eac7fb1d6bc",
@@ -255,5 +246,24 @@
   ],
   "mp3/Snowing.mp3": [
     "metadata:d3a43b39a2e157841b6e3464"
+  ],
+  "mp3/I'm Doing Fine.mp3": [
+    "metadata:6b0949a5afeecb48a9cb7066",
+    "metadata:bbfe3db97ab7c3983ddf307c"
+  ],
+  "mid-mp3s/Paint the Town Blue.mp3": [
+    "metadata:6de3d800bab2269a39290de8",
+    "metadata:c521605f043816dc5208d197"
+  ],
+  "mid-mp3s/What Have They Done to Us.mp3": [
+    "metadata:775f2ca6de661845dbd15809",
+    "metadata:bf007c687138c2086ba97205"
+  ],
+  "mid-mp3s/Ma Meilleure Ennemie.mp3": [
+    "metadata:653f930d06731d66e006b36f",
+    "metadata:1f2ecddd98d98a7fd3f50abe"
+  ],
+  "mid-mp3s/Playground.mp3": [
+    "metadata:5090156087c8ad71a3d84f77"
   ]
 }

@@ -88295,5 +88295,41 @@
     "track": "Safe and Sound.mp3",
     "source": "manual",
     "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T13:32:29-08:00",
+    "track": "Paint the Town Blue.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T13:34:39-08:00",
+    "track": "What Have They Done to Us.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T13:39:02-08:00",
+    "track": "Ma Meilleure Ennemie.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T17:28:32-08:00",
+    "track": "Playground.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T17:35:32-08:00",
+    "track": "Paint the Town Blue.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-10T17:45:10-08:00",
+    "track": "Playground.mp3",
+    "source": "manual",
+    "external_listen": true
   }
 ]

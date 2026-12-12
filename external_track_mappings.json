@@ -247,10 +247,6 @@
   "mp3/Snowing.mp3": [
     "metadata:d3a43b39a2e157841b6e3464"
   ],
-  "mp3/I'm Doing Fine.mp3": [
-    "metadata:6b0949a5afeecb48a9cb7066",
-    "metadata:bbfe3db97ab7c3983ddf307c"
-  ],
   "mid-mp3s/Paint the Town Blue.mp3": [
     "metadata:6de3d800bab2269a39290de8",
     "metadata:c521605f043816dc5208d197"
@@ -265,5 +261,10 @@
   ],
   "mid-mp3s/Playground.mp3": [
     "metadata:5090156087c8ad71a3d84f77"
+  ],
+  "mp3/I'm Doing Fine.mp3": [
+    "metadata:6b0949a5afeecb48a9cb7066",
+    "metadata:bbfe3db97ab7c3983ddf307c",
+    "youtube:yzNXsn68lGs"
   ]
 }

@@ -102,6 +102,9 @@
     "Alexander Joseph",
     "Beethovem"
   ],
+  "G Minor Bach": [
+    "Jacob's Piano"
+  ],
   "Handel": [
     "Handel"
   ],
@@ -117,6 +120,9 @@
   ],
   "Human Legacy": [
     "Patrik Pietschmann"
+  ],
+  "I'm Doing Fine": [
+    "Marino"
   ],
   "Immaterial": [
     "Patrik Pietschmann"
@@ -267,12 +273,18 @@
   "Redecorate": [
     "21P"
   ],
+  "Remembrance": [
+    "Jacob's Piano"
+  ],
   "Reverie": [
     "Jacob's Piano"
   ],
   "Ride (Instrumental)": [
     "GnuS Cello",
     "21P"
+  ],
+  "Rip Out Your Eyes": [
+    "Marino"
   ],
   "Rising": [
     "Jacob's Piano"
@@ -443,6 +455,9 @@
     "Jacob's Piano",
     "Ludovico Einaudi"
   ],
+  "[LE] Experience": [
+    "Ludovico Einaudi"
+  ],
   "[LoL] Legends Never Die (Lyric)": [
     "LoL"
   ],
@@ -451,6 +466,9 @@
   ],
   "[LoL] Worlds Collide": [
     "LoL"
+  ],
+  "[Marino] Im Sorry Mom": [
+    "Marino"
   ],
   "[OR] honeybee": [
     "OR"
@@ -499,11 +517,5 @@
   ],
   "stupid song": [
     "OR"
-  ],
-  "[LE] Experience": [
-    "Ludovico Einaudi"
-  ],
-  "I'm Doing Fine": [
-    "Marino"
   ]
 }

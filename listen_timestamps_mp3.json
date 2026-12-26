@@ -49823,5 +49823,29 @@
     "timestamp": "2026-12-15T11:45:40-08:00",
     "track": "[LE] Experience.mp3",
     "source": "manual"
+  },
+  {
+    "timestamp": "2026-12-24T00:42:05-08:00",
+    "track": "[21P] Ride.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T00:53:01-08:00",
+    "track": "I'm Doing Fine.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:16:12-08:00",
+    "track": "Chlorine.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:59:13-08:00",
+    "track": "Lux Aeterna.mp3",
+    "source": "manual",
+    "external_listen": true
   }
 ]

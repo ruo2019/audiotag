@@ -91428,5 +91428,29 @@
     "track": "rose.mp3",
     "source": "manual",
     "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:30:55-08:00",
+    "track": "Volare.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:38:01-08:00",
+    "track": "Safe and Sound.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:45:02-08:00",
+    "track": "juliet.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-24T01:51:26-08:00",
+    "track": "Ma Meilleure Ennemie.mp3",
+    "source": "manual",
+    "external_listen": true
   }
 ]

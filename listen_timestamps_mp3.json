@@ -50051,5 +50051,17 @@
     "track": "[21P] The Line.mp3",
     "source": "manual",
     "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-29T15:03:18-08:00",
+    "track": "I'm Doing Fine.mp3",
+    "source": "manual",
+    "external_listen": true
+  },
+  {
+    "timestamp": "2026-12-29T19:57:29-08:00",
+    "track": "Rip Out Your Eyes.mp3",
+    "source": "manual",
+    "external_listen": true
   }
 ]
